@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "cyclicplayerlauncher:item/reinforced_player_launcher"
+  }
+}

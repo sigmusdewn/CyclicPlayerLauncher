@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " P ",
+    " D ",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "P": {
+      "item": "cyclicplayerlauncher:player_launcher"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cyclicplayerlauncher:reinforced_player_launcher"
+  }
+}

@@ -18,9 +18,11 @@ build
 .gradle
 
 # other
+eclipse
 run
-logs
-libs
+runs
+run-data
 
-# Files from Forge MDK
-forge*changelog.txt
+repo
+
+CONTEXT/

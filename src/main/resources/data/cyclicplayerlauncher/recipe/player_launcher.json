@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "RSQ",
+    " RS",
+    "D R"
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "R": {
+      "item": "minecraft:glowstone"
+    },
+    "S": {
+      "item": "minecraft:slime_ball"
+    },
+    "Q": {
+      "item": "minecraft:quartz_block"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cyclicplayerlauncher:player_launcher"
+  }
+}
